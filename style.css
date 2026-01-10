@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.4s ease;
+}
+
+.calculator {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+#display {
+  width: 100%;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 32px;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  height: 60px;
+  font-size: 20px;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.2s ease, color 0.2s ease;
+  box-shadow: 0 6px 14px rgba(2,6,23,0.35);
+}
+
+button:active {
+  transform: translateY(2px);
+}
+
+button:hover {
+  background: rgba(0, 255, 255, 0.6);
+  color: black;
+}
+
+.op-btn {
+  background: #ff9800;
+  color: white;
+}
+
+.op-btn:hover {
+  background: #ffb74d;
+  color: #000;
+}
+
+.equal {
+  background: #00e676;
+  color: #001;
+}
+
+.equal:hover {
+  background: #66ffa6;
+}
+
+.light-mode {
+  background: #e3e3e3 !important;
+}
+
+.light-mode .calculator {
+  background: rgba(0,0,0,0.06) !important;
+  box-shadow: 0 0 20px rgba(0,0,0,0.06) !important;
+}
+
+.light-mode #display {
+  background:#fff !important;
+  color:#000 !important;
+  box-shadow: inset 0 -6px 12px rgba(0,0,0,0.03);
+}
+
+.light-mode button {
+  background: rgba(0,0,0,0.05) !important;
+  color:#000 !important;
+  box-shadow: 0 6px 14px rgba(2,6,23,0.03);
+}
+
+.toggle-btn {
+  position:absolute;
+  top:20px;
+  right:20px;
+  background:#00e5ff;
+  padding:10px 20px;
+  border-radius:10px;
+  cursor:pointer;
+  border:none;
+  font-size:14px;
+  transition: transform 0.12s ease;
+}
+.toggle-btn:active { transform: translateY(2px); }
+.toggle-btn:hover {
+  background:#66ffff;
+  color:#000;
+}
